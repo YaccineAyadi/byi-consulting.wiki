@@ -1,10 +1,3 @@
 * [[Home]]
 * [[Project Architecture]]
-  * Project Architecture Overview
-    * [[1. Introduction]]
-    * [[2. High-Level Architecture]]
-      * [[2.1 System Components]]
-    * [[3. Technology Stack]]
-    * [[4. Data Flow]]
-    * [[5. Deployment Strategy]]
 * [[Onboarding]]
